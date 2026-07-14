@@ -366,12 +366,12 @@
       '<div class="scope-summary">' +
       '<div class="scope-summary-item deferred">' +
       '<span class="scope-summary-count">' + totalDeferred + '</span>' +
-      '<span class="scope-summary-label">features deferred to Phase 2</span>' +
+      '<span class="scope-summary-label">scope items deferred to Phase 2</span>' +
       '</div>' +
       '<div class="scope-summary-divider"></div>' +
       '<div class="scope-summary-item restored">' +
       '<span class="scope-summary-count">' + totalRestored + '</span>' +
-      '<span class="scope-summary-label">items restored to Phase 1</span>' +
+      '<span class="scope-summary-label">scope items restored to Phase 1</span>' +
       '</div>' +
       '<div class="scope-summary-divider"></div>' +
       '<div class="scope-summary-item neutral">' +
